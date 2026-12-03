@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <!-- CELL 01 · BLACK DEATH: the sealed quarantine of a burning ship.
+       Every object sits on its hotspot rect (percent of 1080x1920) from src/content/scenes/blackdeath.ts. -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1718"/>
+      <stop offset="0.75" stop-color="#091314"/>
+      <stop offset="1" stop-color="#050a0b"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070d0e"/>
+      <stop offset="1" stop-color="#020404"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16262a"/>
+      <stop offset="1" stop-color="#0b1517"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6566"/>
+      <stop offset="0.45" stop-color="#3a4446"/>
+      <stop offset="1" stop-color="#1c2526"/>
+    </linearGradient>
+    <linearGradient id="pipeV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b6566"/>
+      <stop offset="0.45" stop-color="#3a4446"/>
+      <stop offset="1" stop-color="#1c2526"/>
+    </linearGradient>
+    <radialGradient id="fire" cx="0.5" cy="0.62" r="0.6">
+      <stop offset="0" stop-color="#f4ffb8"/>
+      <stop offset="0.25" stop-color="#d9f942"/>
+      <stop offset="0.6" stop-color="#5c6a12"/>
+      <stop offset="1" stop-color="#0b0f04"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9f942" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#d9f942" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ventDark" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="1" stop-color="#050909"/>
+    </radialGradient>
+    <pattern id="rivets" width="108" height="108" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="4" fill="#1a2a2d"/>
+      <circle cx="11" cy="11" r="1.6" fill="#2b3a3c"/>
+    </pattern>
+    <g id="bolt">
+      <circle r="9" fill="#2b3638"/>
+      <circle r="9" fill="none" stroke="#5b6566" stroke-width="2"/>
+      <path d="M-5 0H5" stroke="#121b1c" stroke-width="2.5"/>
+    </g>
+  </defs>
+
+  <!-- wall plates -->
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect width="1080" height="1500" fill="url(#rivets)" opacity="0.8"/>
+  <g stroke="#050a0b" stroke-width="5">
+    <path d="M216 0V1500M432 0V1500M648 0V1500M864 0V1500"/>
+    <path d="M0 520H1080M0 1110H1080"/>
+  </g>
+  <g stroke="#13211f" stroke-width="2">
+    <path d="M219 0V1500M435 0V1500M651 0V1500M867 0V1500"/>
+    <path d="M0 523H1080M0 1113H1080"/>
+  </g>
+  <!-- rust-dark streaks -->
+  <g fill="#040808" opacity="0.6">
+    <path d="M300 520c6 120 -4 260 10 420l-14 0c-6 -160 0 -300 -6 -420z"/>
+    <path d="M720 1110c4 90 -2 200 8 330h-12c-4 -130 0 -240 -6 -330z"/>
+    <path d="M150 1113c3 60 0 140 6 230h-9c-3 -90 -1 -170 -5 -230z"/>
+  </g>
+
+  <!-- ceiling: the broken fluorescent tube -->
+  <rect x="0" y="0" width="1080" height="34" fill="#030606"/>
+  <path d="M440 34V58M640 34V58" stroke="#3a4446" stroke-width="5"/>
+  <rect x="376" y="56" width="328" height="40" rx="6" fill="#0f1c1e" stroke="#505a5b" stroke-width="3"/>
+  <rect x="392" y="66" width="296" height="18" rx="9" fill="#bdc1c1" opacity="0.32"/>
+  <rect x="392" y="66" width="120" height="18" rx="9" fill="#e9ecd8" opacity="0.25"/>
+  <path d="M600 84l14 26M620 84l-6 34" stroke="#bdc1c1" stroke-width="2" opacity="0.4"/>
+
+  <!-- the veins: main pipes along the wall -->
+  <path d="M0 150H1010V1190" fill="none" stroke="#0a1112" stroke-width="54" stroke-linejoin="round"/>
+  <path d="M0 150H1010" stroke="url(#pipe)" stroke-width="44"/>
+  <path d="M1010 150V1190" stroke="url(#pipeV)" stroke-width="44"/>
+  <rect x="984" y="124" width="52" height="52" rx="6" fill="#2b3638" stroke="#5b6566" stroke-width="3"/>
+  <g fill="#2b3638" stroke="#5b6566" stroke-width="3">
+    <rect x="200" y="120" width="26" height="60" rx="3"/>
+    <rect x="470" y="120" width="26" height="60" rx="3"/>
+    <rect x="980" y="560" width="60" height="26" rx="3"/>
+    <rect x="980" y="1050" width="60" height="26" rx="3"/>
+  </g>
+  <!-- branch down to the panel -->
+  <path d="M540 172V665" stroke="#0a1112" stroke-width="40"/>
+  <path d="M540 172V665" stroke="url(#pipeV)" stroke-width="30"/>
+  <rect x="520" y="300" width="40" height="18" rx="3" fill="#2b3638" stroke="#5b6566" stroke-width="2"/>
+
+  <!-- porthole with the fire outside (hotspot 58,9,32,16 → centre 799,326) -->
+  <circle cx="799" cy="326" r="190" fill="url(#glow)"/>
+  <circle cx="799" cy="326" r="152" fill="#0f1c1e" stroke="#505a5b" stroke-width="8"/>
+  <circle cx="799" cy="326" r="118" fill="url(#fire)"/>
+  <!-- smoke above, flame tongues and the burning deck rail below -->
+  <g fill="#020403" opacity="0.75">
+    <ellipse cx="760" cy="238" rx="70" ry="30"/>
+    <ellipse cx="850" cy="226" rx="56" ry="24"/>
+    <ellipse cx="805" cy="262" rx="60" ry="18"/>
+  </g>
+  <g fill="#f4ffb8" opacity="0.55">
+    <path d="M720 412c6 -40 -6 -60 14 -96c2 30 14 40 12 70c8 -30 20 -42 18 -84c22 34 26 70 16 108z"/>
+    <path d="M790 412c-4 -50 10 -70 4 -120c24 36 30 66 22 96c10 -20 22 -30 22 -64c18 40 18 70 6 88z"/>
+    <path d="M858 412c2 -34 -8 -50 6 -80c12 24 20 44 14 80z"/>
+  </g>
+  <g stroke="#0b0f04" stroke-width="7" fill="none" opacity="0.9">
+    <path d="M684 404H914"/>
+    <path d="M700 404V376M740 404V376M780 404V376M820 404V376M860 404V376M900 404V376M690 376H912"/>
+    <path d="M812 376l26 -120"/>
+  </g>
+  <path d="M720 250a120 120 0 0 1 60 -48" stroke="#ffffff" stroke-opacity="0.25" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="799" cy="326" r="118" fill="none" stroke="#1c2526" stroke-width="10"/>
+  <g>
+    <use href="#bolt" x="799" y="190"/><use href="#bolt" x="895" y="230"/><use href="#bolt" x="935" y="326"/>
+    <use href="#bolt" x="895" y="422"/><use href="#bolt" x="799" y="462"/><use href="#bolt" x="703" y="422"/>
+    <use href="#bolt" x="663" y="326"/><use href="#bolt" x="703" y="230"/>
+  </g>
+
+  <!-- locker with a three-digit lock (hotspot 6,20,30,22 → 65..389 x 384..806) -->
+  <rect x="78" y="396" width="298" height="404" rx="6" fill="#050909"/>
+  <rect x="86" y="402" width="282" height="390" rx="5" fill="url(#metal)" stroke="#505a5b" stroke-width="5"/>
+  <g stroke="#050909" stroke-width="6" stroke-linecap="round">
+    <path d="M120 440H330M120 462H330M120 484H330"/>
+  </g>
+  <path d="M227 410V784" stroke="#050909" stroke-width="4"/>
+  <rect x="170" y="560" width="14" height="70" rx="5" fill="#3a4446" stroke="#5b6566" stroke-width="2"/>
+  <rect x="270" y="560" width="14" height="70" rx="5" fill="#3a4446" stroke="#5b6566" stroke-width="2"/>
+  <!-- the lock -->
+  <rect x="246" y="640" width="96" height="52" rx="5" fill="#16201f" stroke="#bdc1c1" stroke-opacity="0.7" stroke-width="3"/>
+  <g fill="#0a1112" stroke="#5b6566" stroke-width="2">
+    <rect x="254" y="648" width="24" height="36" rx="3"/>
+    <rect x="282" y="648" width="24" height="36" rx="3"/>
+    <rect x="310" y="648" width="24" height="36" rx="3"/>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="22" font-weight="600" fill="#bdc1c1" text-anchor="middle">
+    <text x="266" y="674">0</text><text x="294" y="674">0</text><text x="322" y="674">0</text>
+  </g>
+  <path d="M294 640v-22a16 16 0 0 0 -32 0" fill="none" stroke="#5b6566" stroke-width="5"/>
+  <text x="150" y="760" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="600" fill="#505a5b" letter-spacing="4">O₂ · 01</text>
+
+  <!-- shelf with the open logbook (hotspot 8,46,26,9 → 86..367 x 883..1056) -->
+  <path d="M84 1040H380" stroke="#505a5b" stroke-width="10"/>
+  <path d="M110 1045l-20 40M354 1045l20 40" stroke="#3a4446" stroke-width="7"/>
+  <g transform="rotate(-4 226 975)">
+    <path d="M110 1028l112 -14v-118l-112 14z" fill="#9aa09c"/>
+    <path d="M222 1014l114 10v-118l-114 -10z" fill="#bdc1c1"/>
+    <path d="M222 1014v-118" stroke="#505a5b" stroke-width="3"/>
+    <g stroke="#3a4446" stroke-width="3" opacity="0.8">
+      <path d="M126 930l80 -10M126 950l80 -10M126 970l80 -10M126 990l60 -8"/>
+      <path d="M238 914l82 7M238 934l82 7M238 954l82 7M238 974l70 6M238 994l50 4"/>
+    </g>
+    <path d="M110 1028l112 -14 114 10v8l-114 -10 -112 14z" fill="#3a4446"/>
+  </g>
+
+  <!-- pipe panel with the valve socket (hotspot 38,34,24,18 → 410..670 x 653..998) -->
+  <rect x="418" y="662" width="244" height="330" rx="8" fill="#050909"/>
+  <rect x="424" y="668" width="232" height="318" rx="7" fill="url(#metal)" stroke="#505a5b" stroke-width="5"/>
+  <g transform="translate(452 698)" stroke="#3a4446" stroke-width="10" fill="none" stroke-linecap="square" opacity="0.9">
+    <path d="M0 40H40V80M80 0V40H120M40 120H80V160M120 80H160V120M0 160V120"/>
+    <path d="M160 0V40" stroke="#505a5b"/>
+  </g>
+  <rect x="452" y="698" width="176" height="176" fill="none" stroke="#1c2526" stroke-width="3"/>
+  <!-- valve socket: a key goes here -->
+  <circle cx="540" cy="930" r="34" fill="#0a1112" stroke="#bdc1c1" stroke-opacity="0.75" stroke-width="5"/>
+  <rect x="528" y="918" width="24" height="24" rx="2" fill="#020404" stroke="#bdc1c1" stroke-opacity="0.6" stroke-width="3"/>
+  <path d="M540 896v-6M540 970v-6M506 930h6M568 930h6" stroke="#5b6566" stroke-width="4"/>
+  <g><use href="#bolt" x="442" y="686"/><use href="#bolt" x="638" y="686"/><use href="#bolt" x="442" y="968"/><use href="#bolt" x="638" y="968"/></g>
+
+  <!-- hose from the panel to the oxygen mask (hotspot 66,34,26,16 → 713..994 x 653..960) -->
+  <path d="M656 760c60 0 70 -60 120 -60s60 60 70 110" fill="none" stroke="#0a1112" stroke-width="30"/>
+  <path d="M656 760c60 0 70 -60 120 -60s60 60 70 110" fill="none" stroke="#2b3638" stroke-width="22"/>
+  <path d="M656 760c60 0 70 -60 120 -60s60 60 70 110" fill="none" stroke="#5b6566" stroke-width="22" stroke-dasharray="4 12"/>
+  <path d="M846 680V700" stroke="#505a5b" stroke-width="6"/>
+  <circle cx="846" cy="672" r="10" fill="none" stroke="#505a5b" stroke-width="5"/>
+  <g transform="translate(846 870)">
+    <path d="M-78 -52c0 -20 30 -36 78 -36s78 16 78 36v40c0 50 -36 80 -78 80s-78 -30 -78 -80z" fill="#16201f" stroke="#505a5b" stroke-width="6"/>
+    <path d="M-52 -40c10 -12 30 -18 52 -18s42 6 52 18" fill="none" stroke="#bdc1c1" stroke-opacity="0.35" stroke-width="5"/>
+    <rect x="-30" y="10" width="60" height="58" rx="12" fill="#2b3638" stroke="#5b6566" stroke-width="4"/>
+    <g stroke="#0a1112" stroke-width="5"><path d="M-18 26h36M-18 40h36M-18 54h36"/></g>
+    <path d="M-78 -20h-26M78 -20h26" stroke="#3a4446" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- the bulkhead somebody knocks on (hotspot 6,60,34,16 → 65..432 x 1152..1459) -->
+  <rect x="74" y="1162" width="350" height="290" rx="6" fill="#0f1c1e" stroke="#505a5b" stroke-width="5"/>
+  <rect x="90" y="1178" width="318" height="258" rx="4" fill="none" stroke="#1c2b2d" stroke-width="3"/>
+  <g>
+    <use href="#bolt" x="96" y="1184"/><use href="#bolt" x="402" y="1184"/><use href="#bolt" x="96" y="1430"/><use href="#bolt" x="402" y="1430"/>
+    <use href="#bolt" x="249" y="1184"/><use href="#bolt" x="249" y="1430"/>
+  </g>
+  <!-- dents from the other side -->
+  <g fill="#081011" stroke="#1c2b2d" stroke-width="2">
+    <ellipse cx="170" cy="1250" rx="20" ry="13" transform="rotate(-20 170 1250)"/>
+    <ellipse cx="318" cy="1338" rx="15" ry="11" transform="rotate(25 318 1338)"/>
+    <ellipse cx="236" cy="1372" rx="12" ry="9"/>
+  </g>
+  <path d="M176 1240l-24 -30l-12 4M326 1330l28 -22" stroke="#050909" stroke-width="3" fill="none"/>
+  <text x="110" y="1410" font-family="IBM Plex Mono, monospace" font-size="24" font-weight="600" fill="#3a4446" letter-spacing="4">BULKHEAD 3</text>
+
+  <!-- vent with something inside (hotspot 62,62,30,10 → 670..994 x 1190..1382) -->
+  <path d="M1010 1190v20" stroke="url(#pipeV)" stroke-width="44"/>
+  <rect x="680" y="1200" width="306" height="172" rx="6" fill="url(#ventDark)" stroke="#505a5b" stroke-width="6"/>
+  <g stroke="#2b3638" stroke-width="12" stroke-linecap="round">
+    <path d="M700 1228H966M700 1258H966M700 1288H966M700 1318H966M700 1348H966"/>
+  </g>
+  <g stroke="#5b6566" stroke-width="2" opacity="0.6">
+    <path d="M700 1222H966M700 1252H966M700 1282H966M700 1312H966M700 1342H966"/>
+  </g>
+  <circle cx="842" cy="1270" r="3" fill="#bdc1c1" opacity="0.5"/>
+  <circle cx="860" cy="1272" r="3" fill="#bdc1c1" opacity="0.5"/>
+  <g stroke="#bdc1c1" stroke-opacity="0.35" stroke-width="2.5" fill="none">
+    <path d="M690 1388l20 30M704 1388l18 34M718 1388l14 28"/>
+    <path d="M940 1386l-10 36M954 1388l-6 30"/>
+  </g>
+  <g><use href="#bolt" x="694" y="1214"/><use href="#bolt" x="972" y="1214"/><use href="#bolt" x="694" y="1358"/><use href="#bolt" x="972" y="1358"/></g>
+
+  <!-- floor -->
+  <path d="M0 1500H1080V1920H0z" fill="url(#floor)"/>
+  <path d="M0 1500H1080" stroke="#1c2526" stroke-width="6"/>
+  <g stroke="#0b1416" stroke-width="3">
+    <path d="M540 1500L-200 1920M540 1500L100 1920M540 1500L330 1920M540 1500L540 1920M540 1500L750 1920M540 1500L980 1920M540 1500L1280 1920"/>
+    <path d="M0 1560H1080M0 1640H1080M0 1740H1080M0 1860H1080"/>
+  </g>
+
+  <!-- floor hatch with its keypad (hotspot 32,80,36,10 → 346..734 x 1536..1728) -->
+  <path d="M396 1548H684L736 1716H344z" fill="#050909"/>
+  <path d="M404 1554H676L724 1708H356z" fill="#0f1c1e" stroke="#505a5b" stroke-width="6"/>
+  <path d="M426 1572H654L692 1690H388z" fill="none" stroke="#1c2b2d" stroke-width="3"/>
+  <g stroke="#2b3638" stroke-width="5"><path d="M440 1600H640M432 1630H648M422 1660H658"/></g>
+  <path d="M500 1690v-26h80v26" fill="none" stroke="#5b6566" stroke-width="8" stroke-linecap="round"/>
+  <rect x="742" y="1600" width="56" height="70" rx="5" fill="#16201f" stroke="#bdc1c1" stroke-opacity="0.6" stroke-width="3"/>
+  <g fill="#3a4446">
+    <rect x="750" y="1610" width="12" height="10"/><rect x="766" y="1610" width="12" height="10"/><rect x="782" y="1610" width="12" height="10"/>
+    <rect x="750" y="1626" width="12" height="10"/><rect x="766" y="1626" width="12" height="10"/><rect x="782" y="1626" width="12" height="10"/>
+    <rect x="750" y="1642" width="12" height="10"/><rect x="766" y="1642" width="12" height="10"/><rect x="782" y="1642" width="12" height="10"/>
+  </g>
+  <path d="M736 1640h6" stroke="#3a4446" stroke-width="4"/>
+</svg>
