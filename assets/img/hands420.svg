@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
+  <!-- Clock hands at 4:20, as every clock shows them in the mirror world. -->
+  <g stroke="#d9f942" stroke-linecap="round" opacity="0.9">
+    <path d="M50 50L64 62" stroke-width="5"/>
+    <path d="M50 50L76 65" stroke-width="3"/>
+  </g>
+  <circle cx="50" cy="50" r="3" fill="#d9f942"/>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <!-- CELL 03 · HAD ENOUGH: a waiting room with no door, where time has stopped.
+       Objects sit on the hotspot rects of src/content/scenes/hadenough.ts (percent of 1080x1920). -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e191a"/>
+      <stop offset="1" stop-color="#091314"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091112"/>
+      <stop offset="1" stop-color="#030505"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2a2c"/>
+      <stop offset="0.5" stop-color="#0c1617"/>
+      <stop offset="1" stop-color="#16262a"/>
+    </linearGradient>
+    <g id="clock">
+      <circle r="40" fill="#0f1c1e" stroke="#505a5b" stroke-width="5"/>
+      <g stroke="#3a4446" stroke-width="3"><path d="M0 -32v8M0 32v-8M-32 0h8M32 0h-8"/></g>
+      <circle r="3" fill="#3a4446"/>
+    </g>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <!-- wallpaper of dead clocks -->
+  <g opacity="0.55">
+    <use href="#clock" x="320" y="470" transform="scale(0.6)"/>
+    <use href="#clock" x="1440" y="470" transform="scale(0.6)"/>
+    <use href="#clock" x="1700" y="1720" transform="scale(0.6)"/>
+    <use href="#clock" x="140" y="1720" transform="scale(0.6)"/>
+    <use href="#clock" x="1600" y="160" transform="scale(0.6)"/>
+    <use href="#clock" x="200" y="160" transform="scale(0.6)"/>
+    <use href="#clock" x="900" y="1700" transform="scale(0.6)"/>
+  </g>
+  <path d="M0 1380H1080" stroke="#1c2526" stroke-width="6"/>
+
+  <!-- the big clock with its countdown panel (hotspot 32,8,36,14 → 346..734 x 154..422) -->
+  <circle cx="540" cy="250" r="128" fill="#0f1c1e" stroke="#5b6566" stroke-width="10"/>
+  <circle cx="540" cy="250" r="110" fill="#091314" stroke="#2b3638" stroke-width="3"/>
+  <g stroke="#505a5b" stroke-width="5">
+    <path d="M540 150v18M540 350v-18M440 250h18M640 250h-18M469 179l12 12M611 321l-12-12M611 179l-12 12M469 321l12-12"/>
+  </g>
+  <rect x="470" y="364" width="140" height="44" rx="4" fill="#020404" stroke="#505a5b" stroke-width="3"/>
+
+  <!-- two small clocks without hands (hotspots 6,11,18,10 and 76,11,18,10) -->
+  <use href="#clock" x="162" y="307" transform="translate(-48 -91) scale(1.3)"/>
+  <use href="#clock" x="918" y="307" transform="translate(-277 -91) scale(1.3)"/>
+
+  <!-- the mirror across the wall (hotspot 8,28,84,22 → 86..994 x 538..960) -->
+  <rect x="78" y="530" width="924" height="438" fill="#2b3638"/>
+  <rect x="94" y="546" width="892" height="406" fill="url(#glass)"/>
+  <!-- in the mirror: the room again, dimmer, and you, standing with your back turned -->
+  <g opacity="0.45">
+    <path d="M94 900H986" stroke="#3a4446" stroke-width="4"/>
+    <g fill="#16201f" stroke="#2b3638" stroke-width="2">
+      <rect x="200" y="840" width="60" height="60"/><rect x="290" y="840" width="60" height="60"/>
+      <rect x="720" y="840" width="60" height="60"/><rect x="810" y="840" width="60" height="60"/>
+    </g>
+  </g>
+  <g transform="translate(540 905)" opacity="0.8">
+    <path d="M-34 -150h68l10 140h-88z" fill="#2b3638"/>
+    <circle cy="-180" r="30" fill="#3a4446"/>
+    <path d="M-30 -10v60M30 -10v60" stroke="#2b3638" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <path d="M120 570l120 -20M120 600l60 -10M860 930l100 -20" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- emergency cabinet with the hammer (hotspot 6,55,24,14 → 65..324 x 1056..1325) -->
+  <rect x="70" y="1060" width="250" height="262" rx="6" fill="#0f1c1e" stroke="#505a5b" stroke-width="5"/>
+  <rect x="92" y="1112" width="206" height="150" fill="#050909" stroke="#bdc1c1" stroke-opacity="0.4" stroke-width="3"/>
+  <path d="M130 1250l70 -110" stroke="#5b6566" stroke-width="12" stroke-linecap="round"/>
+  <rect x="180" y="1124" width="56" height="30" rx="3" fill="#505a5b" transform="rotate(-57 208 1139)"/>
+  <path d="M100 1120l190 130M290 1120l-60 40" stroke="#ffffff" stroke-opacity="0.06" stroke-width="6"/>
+  <text x="195" y="1094" font-family="IBM Plex Mono, monospace" font-size="17" font-weight="600" fill="#d9f942" text-anchor="middle" letter-spacing="2">IN CASE OF EMERGENCY</text>
+  <rect x="150" y="1278" width="90" height="32" rx="3" fill="#16201f" stroke="#bdc1c1" stroke-opacity="0.6" stroke-width="2"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="18" fill="#bdc1c1" text-anchor="middle"><text x="195" y="1301">0 0 0 0</text></g>
+
+  <!-- calendar with a single day (hotspot 72,55,20,12 → 778..994 x 1056..1286) -->
+  <rect x="800" y="1064" width="176" height="210" fill="#bdc1c1" opacity="0.85"/>
+  <rect x="800" y="1064" width="176" height="46" fill="#505a5b"/>
+  <circle cx="840" cy="1064" r="7" fill="#091314"/><circle cx="936" cy="1064" r="7" fill="#091314"/>
+  <text x="888" y="1100" font-family="IBM Plex Mono, monospace" font-size="20" font-weight="600" fill="#0a1112" text-anchor="middle" letter-spacing="3">TODAY</text>
+  <text x="888" y="1220" font-family="IBM Plex Mono, monospace" font-size="84" font-weight="600" fill="#0a1112" text-anchor="middle">·</text>
+
+  <!-- floor -->
+  <path d="M0 1380H1080V1920H0z" fill="url(#floor)"/>
+  <g stroke="#0b1416" stroke-width="3">
+    <path d="M540 1380L-200 1920M540 1380L120 1920M540 1380L340 1920M540 1380L540 1920M540 1380L740 1920M540 1380L960 1920M540 1380L1280 1920"/>
+    <path d="M0 1440H1080M0 1530H1080M0 1660H1080M0 1840H1080"/>
+  </g>
+
+  <!-- a row of plastic chairs (hotspot 8,74,84,10 → 86..994 x 1421..1613) -->
+  <g>
+    <path d="M86 1560H994" stroke="#2b3638" stroke-width="10"/>
+    <g fill="#1c2b2d" stroke="#505a5b" stroke-width="3">
+      <path d="M110 1440h120v80h-120z"/><path d="M104 1520h132v26h-132z"/>
+      <path d="M260 1440h120v80h-120z"/><path d="M254 1520h132v26h-132z"/>
+      <path d="M440 1440h120v80h-120z"/><path d="M434 1520h132v26h-132z"/>
+      <path d="M620 1440h120v80h-120z"/><path d="M614 1520h132v26h-132z"/>
+      <path d="M800 1440h120v80h-120z"/><path d="M794 1520h132v26h-132z"/>
+    </g>
+    <g stroke="#2b3638" stroke-width="8"><path d="M120 1560v50M340 1560v50M560 1560v50M780 1560v50M960 1560v50"/></g>
+  </g>
+</svg>

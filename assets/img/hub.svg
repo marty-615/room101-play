@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <!-- The corridor: brutalist concrete, the Prophet's screen, three cell doors, ROOM 101 at the end.
+       Objects sit on the hotspot rects of src/content/scenes/hub.ts (percent of 1080x1920). -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1819"/>
+      <stop offset="1" stop-color="#091314"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081011"/>
+      <stop offset="1" stop-color="#030505"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16262a"/>
+      <stop offset="0.5" stop-color="#1c2c2f"/>
+      <stop offset="1" stop-color="#101c1e"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#1e2f24"/>
+      <stop offset="1" stop-color="#030606"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9f942" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#d9f942" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" opacity="0.45"/>
+    </pattern>
+    <g id="cellDoor">
+      <!-- 281 x 576 door; origin top-left of the hotspot -->
+      <rect x="-14" y="-18" width="309" height="606" fill="#050909"/>
+      <rect x="-8" y="-12" width="297" height="594" fill="#2b3638"/>
+      <rect x="6" y="2" width="269" height="574" fill="url(#door)" stroke="#505a5b" stroke-width="4"/>
+      <rect x="86" y="70" width="110" height="80" fill="#020404" stroke="#5b6566" stroke-width="5"/>
+      <path d="M108 72V148M130 72V148M152 72V148M174 72V148" stroke="#3a4446" stroke-width="5"/>
+      <rect x="30" y="260" width="221" height="2" fill="#0b1416"/>
+      <rect x="30" y="420" width="221" height="2" fill="#0b1416"/>
+      <rect x="226" y="300" width="22" height="70" rx="4" fill="#3a4446" stroke="#5b6566" stroke-width="3"/>
+      <g fill="#1c2b2d">
+        <circle cx="24" cy="24" r="5"/><circle cx="257" cy="24" r="5"/><circle cx="24" cy="554" r="5"/><circle cx="257" cy="554" r="5"/>
+        <circle cx="24" cy="290" r="5"/><circle cx="257" cy="290" r="5"/>
+      </g>
+      <rect x="-8" y="582" width="297" height="10" fill="#1c2526"/>
+    </g>
+  </defs>
+
+  <!-- concrete wall with formwork seams and tie holes -->
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <g stroke="#060c0d" stroke-width="4">
+    <path d="M0 300H1080M0 640H1080M0 980H1080"/>
+    <path d="M360 0V1400M720 0V1400"/>
+  </g>
+  <g fill="#050a0b">
+    <circle cx="90" cy="150" r="7"/><circle cx="270" cy="150" r="7"/><circle cx="810" cy="150" r="7"/><circle cx="990" cy="150" r="7"/>
+    <circle cx="90" cy="470" r="7"/><circle cx="990" cy="470" r="7"/><circle cx="270" cy="470" r="7"/><circle cx="810" cy="470" r="7"/>
+    <circle cx="180" cy="1160" r="7"/><circle cx="540" cy="1160" r="7"/><circle cx="900" cy="1160" r="7"/>
+  </g>
+  <g fill="#040808" opacity="0.6">
+    <path d="M140 300c4 80 -2 180 6 300h-10c-4 -110 0 -210 -6 -300z"/>
+    <path d="M940 640c5 70 -3 150 6 260h-11c-3 -100 1 -180 -5 -260z"/>
+  </g>
+
+  <!-- ceiling and two buzzing tubes -->
+  <rect width="1080" height="40" fill="#030606"/>
+  <g>
+    <rect x="90" y="52" width="300" height="30" rx="5" fill="#0f1c1e" stroke="#505a5b" stroke-width="3"/>
+    <rect x="102" y="59" width="276" height="14" rx="7" fill="#bdc1c1" opacity="0.45"/>
+    <rect x="690" y="52" width="300" height="30" rx="5" fill="#0f1c1e" stroke="#505a5b" stroke-width="3"/>
+    <rect x="702" y="59" width="276" height="14" rx="7" fill="#bdc1c1" opacity="0.2"/>
+  </g>
+
+  <!-- the Prophet's screen (hotspot 30,8,40,14 → 324..756 x 154..422) -->
+  <ellipse cx="540" cy="290" rx="330" ry="210" fill="url(#halo)"/>
+  <path d="M500 100H580L560 154H520z" fill="#1c2526" stroke="#3a4446" stroke-width="3"/>
+  <rect x="318" y="148" width="444" height="280" rx="18" fill="#0f1c1e" stroke="#505a5b" stroke-width="7"/>
+  <rect x="342" y="170" width="396" height="236" rx="14" fill="url(#screenGlow)"/>
+  <g transform="translate(540 290)" fill="none" stroke="#d9f942" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" opacity="0.85">
+    <path d="M-32 -12V-36a32 32 0 0 1 64 0v24"/>
+    <path d="M-46 -12H46V62H-46Z"/>
+    <circle cx="0" cy="18" r="9"/>
+    <path d="M0 27v16"/>
+  </g>
+  <rect x="342" y="170" width="396" height="236" rx="14" fill="url(#scan)"/>
+  <circle cx="726" cy="404" r="5" fill="#d9f942" opacity="0.8"/>
+
+  <!-- the three cell doors -->
+  <use href="#cellDoor" x="54" y="768"/>
+  <use href="#cellDoor" x="400" y="768"/>
+  <use href="#cellDoor" x="745" y="768"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="30" font-weight="600" fill="#bdc1c1" text-anchor="middle" letter-spacing="4">
+    <text x="194" y="745">CELL 01</text>
+    <text x="540" y="745">CELL 02</text>
+    <text x="885" y="745">CELL 03</text>
+  </g>
+  <g fill="#505a5b" font-family="IBM Plex Mono, monospace" font-size="18" text-anchor="middle" letter-spacing="3">
+    <text x="194" y="1010">BLACK DEATH</text>
+    <text x="540" y="1010">LUMBAGO</text>
+    <text x="885" y="1010">HAD ENOUGH</text>
+  </g>
+
+  <!-- floor -->
+  <path d="M0 1380H1080V1920H0z" fill="url(#floor)"/>
+  <path d="M0 1380H1080" stroke="#1c2526" stroke-width="6"/>
+  <g stroke="#0b1416" stroke-width="3">
+    <path d="M540 1380L-200 1920M540 1380L120 1920M540 1380L340 1920M540 1380L540 1920M540 1380L740 1920M540 1380L960 1920M540 1380L1280 1920"/>
+    <path d="M0 1440H1080M0 1530H1080M0 1660H1080M0 1840H1080"/>
+  </g>
+  <path d="M480 1380v540M600 1380v540" stroke="#d9f942" stroke-opacity="0.08" stroke-width="10"/>
+
+  <!-- ROOM 101 at the end of the corridor (hotspot 30,76,40,16 → 324..756 x 1459..1766) -->
+  <rect x="300" y="1440" width="480" height="340" fill="#030606"/>
+  <rect x="312" y="1452" width="456" height="316" fill="#2b3638"/>
+  <rect x="330" y="1470" width="420" height="298" fill="#0b1415" stroke="#505a5b" stroke-width="6"/>
+  <path d="M540 1470V1768" stroke="#050909" stroke-width="6"/>
+  <g stroke="#1c2b2d" stroke-width="4">
+    <path d="M350 1540H530M550 1540H730M350 1700H530M550 1700H730"/>
+  </g>
+  <rect x="440" y="1484" width="200" height="40" fill="#050909" stroke="#d9f942" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="540" y="1513" font-family="IBM Plex Mono, monospace" font-size="24" font-weight="600" fill="#d9f942" text-anchor="middle" letter-spacing="5" opacity="0.9">ROOM 101</text>
+  <!-- the three souvenir locks are drawn by the game over this door (lit sockets) -->
+  <path d="M300 1440H780" stroke="#505a5b" stroke-width="5"/>
+</svg>

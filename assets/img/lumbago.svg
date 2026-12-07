@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <!-- CELL 02 · LUMBAGO: a confessional joined to a doctor's office.
+       Objects sit on the hotspot rects of src/content/scenes/lumbago.ts (percent of 1080x1920). -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1718"/>
+      <stop offset="1" stop-color="#081112"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1819"/>
+      <stop offset="0.5" stop-color="#132122"/>
+      <stop offset="1" stop-color="#0a1314"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081011"/>
+      <stop offset="1" stop-color="#020404"/>
+    </linearGradient>
+    <linearGradient id="lightbox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd4cf"/>
+      <stop offset="1" stop-color="#9aa29d"/>
+    </linearGradient>
+    <pattern id="tiles" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="none" stroke="#0f1c1e" stroke-width="3"/>
+    </pattern>
+    <pattern id="lattice" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 0L22 22M22 0L0 22" stroke="#2b3638" stroke-width="4"/>
+    </pattern>
+  </defs>
+
+  <!-- clinical tiled wall -->
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect width="1080" height="1500" fill="url(#tiles)" opacity="0.8"/>
+  <path d="M0 1100H1080" stroke="#13211f" stroke-width="10"/>
+
+  <!-- x-ray light box (hotspot 52,16,40,24 → 562..994 x 307..768) -->
+  <rect x="566" y="312" width="424" height="452" rx="8" fill="#0f1c1e" stroke="#505a5b" stroke-width="6"/>
+  <rect x="590" y="336" width="376" height="404" fill="url(#lightbox)" opacity="0.9"/>
+  <g transform="translate(778 538)">
+    <rect x="-120" y="-190" width="240" height="380" fill="#121a1a"/>
+    <!-- a hint of the spine; the full x-ray opens on tap -->
+    <g fill="#9aa29d" opacity="0.8">
+      <rect x="-34" y="-170" width="68" height="46" rx="10"/>
+      <rect x="-36" y="-110" width="72" height="50" rx="10"/>
+      <rect x="-38" y="-46" width="76" height="52" rx="10"/>
+      <rect x="-40" y="20" width="80" height="54" rx="10"/>
+      <rect x="-42" y="88" width="84" height="56" rx="10"/>
+    </g>
+    <path d="M-80 160c30 -20 130 -20 160 0" stroke="#9aa29d" stroke-width="10" fill="none" opacity="0.6"/>
+  </g>
+  <path d="M600 344h50M600 356h30" stroke="#121a1a" stroke-width="4"/>
+  <circle cx="954" cy="352" r="8" fill="#d9f942" opacity="0.8"/>
+
+  <!-- confessional booth -->
+  <rect x="40" y="560" width="400" height="700" fill="url(#wood)" stroke="#505a5b" stroke-width="5"/>
+  <path d="M30 560H450L420 520H60z" fill="#132122" stroke="#505a5b" stroke-width="4"/>
+  <rect x="70" y="600" width="210" height="620" rx="4" fill="#060c0d" stroke="#2b3638" stroke-width="4"/>
+  <path d="M78 610q100 40 194 0V1210H78z" fill="#0a1415"/>
+  <g stroke="#2b3638" stroke-width="3"><path d="M100 640V1190M140 650V1195M180 652V1196M220 650V1195M255 640V1190"/></g>
+  <!-- the grille the voice speaks through (hotspot 28,34,12,10 → 302..432 x 653..845) -->
+  <rect x="304" y="656" width="126" height="186" rx="6" fill="#020404" stroke="#5b6566" stroke-width="5"/>
+  <rect x="314" y="666" width="106" height="166" fill="url(#lattice)"/>
+  <path d="M296 860H440" stroke="#505a5b" stroke-width="10"/>
+  <rect x="300" y="1150" width="130" height="40" rx="4" fill="#132122" stroke="#2b3638" stroke-width="3"/>
+
+  <!-- the cross, turned to the wall (hotspot 44,43,8,10 → 475..562 x 826..1018) -->
+  <g transform="translate(518 920)">
+    <rect x="-11" y="-88" width="22" height="182" rx="3" fill="#1c2b2d" stroke="#3a4446" stroke-width="3"/>
+    <rect x="-52" y="-52" width="104" height="22" rx="3" fill="#1c2b2d" stroke="#3a4446" stroke-width="3"/>
+    <circle cx="0" cy="-41" r="5" fill="#505a5b"/>
+    <path d="M0 -100v12" stroke="#5b6566" stroke-width="3"/>
+    <text x="0" y="74" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3a4446" text-anchor="middle" transform="rotate(-90 0 74)">BACK</text>
+  </g>
+
+  <!-- coat on a hook (hotspot 81,43,16,22 → 875..1048 x 826..1248) -->
+  <path d="M960 830v20" stroke="#5b6566" stroke-width="8" stroke-linecap="round"/>
+  <path d="M960 850c-40 10 -70 40 -76 80l-8 300h168l-8 -300c-6 -40 -36 -70 -76 -80z" fill="#16201f" stroke="#3a4446" stroke-width="4"/>
+  <path d="M960 852l-30 70 30 30 30 -30z" fill="#0a1112"/>
+  <path d="M960 952V1230" stroke="#0a1112" stroke-width="4"/>
+  <rect x="896" y="1080" width="52" height="40" rx="4" fill="#0f1819" stroke="#2b3638" stroke-width="3"/>
+  <g fill="#3a4446"><circle cx="970" cy="1010" r="5"/><circle cx="970" cy="1070" r="5"/><circle cx="970" cy="1130" r="5"/></g>
+
+  <!-- old two-pan scale on a shelf (hotspot 52,55,28,13 → 562..864 x 1056..1306) -->
+  <path d="M556 1300H872" stroke="#505a5b" stroke-width="12"/>
+  <path d="M580 1306l-20 50M848 1306l20 50" stroke="#3a4446" stroke-width="8"/>
+  <path d="M713 1290V1110" stroke="#5b6566" stroke-width="10"/>
+  <path d="M670 1294h86" stroke="#5b6566" stroke-width="10" stroke-linecap="round"/>
+  <path d="M600 1112L826 1104" stroke="#bdc1c1" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="713" cy="1108" r="10" fill="#505a5b"/>
+  <path d="M606 1112l-30 80M606 1112l30 80M820 1104l-30 70M820 1104l30 70" stroke="#5b6566" stroke-width="3"/>
+  <path d="M566 1192h80q-6 26 -40 26t-40 -26z" fill="#2b3638" stroke="#bdc1c1" stroke-width="3"/>
+  <path d="M780 1174h80q-6 26 -40 26t-40 -26z" fill="#2b3638" stroke="#bdc1c1" stroke-width="3"/>
+  <rect x="802" y="1146" width="36" height="28" rx="3" fill="#505a5b"/>
+  <text x="820" y="1166" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600" fill="#0a1112" text-anchor="middle">7</text>
+  <rect x="690" y="1236" width="46" height="22" rx="3" fill="#0a1112" stroke="#505a5b" stroke-width="2"/>
+  <circle cx="713" cy="1247" r="4" fill="#bdc1c1"/>
+
+  <!-- floor -->
+  <path d="M0 1500H1080V1920H0z" fill="url(#floor)"/>
+  <path d="M0 1500H1080" stroke="#1c2526" stroke-width="6"/>
+  <g stroke="#0b1416" stroke-width="3">
+    <path d="M540 1500L-260 1920M540 1500L60 1920M540 1500L300 1920M540 1500L540 1920M540 1500L780 1920M540 1500L1020 1920M540 1500L1340 1920"/>
+    <path d="M0 1570H1080M0 1660H1080M0 1780H1080"/>
+  </g>
+
+  <!-- the door with its three-digit lock (hotspot 10,69,30,24 → 108..432 x 1325..1786) -->
+  <rect x="112" y="1330" width="316" height="452" fill="#0f1c1e" stroke="#505a5b" stroke-width="6"/>
+  <rect x="140" y="1360" width="260" height="170" fill="none" stroke="#1c2b2d" stroke-width="4"/>
+  <rect x="140" y="1560" width="260" height="190" fill="none" stroke="#1c2b2d" stroke-width="4"/>
+  <rect x="356" y="1530" width="54" height="40" rx="4" fill="#16201f" stroke="#bdc1c1" stroke-opacity="0.7" stroke-width="3"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="16" font-weight="600" fill="#bdc1c1" text-anchor="middle">
+    <text x="369" y="1556">0</text><text x="383" y="1556">0</text><text x="397" y="1556">0</text>
+  </g>
+  <circle cx="340" cy="1600" r="9" fill="none" stroke="#3a4446" stroke-width="4"/>
+
+  <!-- the doctor's desk (hotspot 55,76,40,10 → 594..1026 x 1459..1651) -->
+  <path d="M600 1470H1020L1040 1500H580z" fill="#1c2b2d" stroke="#505a5b" stroke-width="4"/>
+  <rect x="600" y="1500" width="420" height="140" fill="#0f1819" stroke="#3a4446" stroke-width="4"/>
+  <rect x="620" y="1520" width="180" height="50" rx="3" fill="none" stroke="#2b3638" stroke-width="3"/>
+  <path d="M700 1545h20" stroke="#5b6566" stroke-width="5" stroke-linecap="round"/>
+  <path d="M610 1640v120M1010 1640v120" stroke="#2b3638" stroke-width="10"/>
+  <path d="M860 1466l50 -10l60 6l-40 10z" fill="#9aa29d" opacity="0.6"/>
+</svg>

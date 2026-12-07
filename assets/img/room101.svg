@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <!-- ROOM 101: a sterile tiled room. The Prophet's screen, his writing, the hollow crown,
+       the chair with straps, the door he points at, the drain. Hotspots: src/content/scenes/room101.ts. -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3638"/>
+      <stop offset="1" stop-color="#1c2526"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2526"/>
+      <stop offset="1" stop-color="#0a1112"/>
+    </linearGradient>
+    <radialGradient id="screen" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#1e2f24"/>
+      <stop offset="1" stop-color="#030606"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9f942" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#d9f942" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tiles" width="90" height="90" patternUnits="userSpaceOnUse">
+      <rect width="90" height="90" fill="none" stroke="#3a4446" stroke-width="3"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#wall)"/>
+  <rect width="1080" height="1400" fill="url(#tiles)" opacity="0.9"/>
+  <!-- harsh white tubes -->
+  <rect x="140" y="40" width="300" height="26" rx="6" fill="#e8ecd9" opacity="0.7"/>
+  <rect x="640" y="40" width="300" height="26" rx="6" fill="#e8ecd9" opacity="0.7"/>
+
+  <!-- the Prophet's huge screen (hotspot 20,6,60,16 → 216..864 x 115..422) -->
+  <ellipse cx="540" cy="270" rx="420" ry="240" fill="url(#halo)"/>
+  <rect x="206" y="106" width="668" height="326" rx="20" fill="#0f1c1e" stroke="#5b6566" stroke-width="8"/>
+  <rect x="232" y="130" width="616" height="278" rx="14" fill="url(#screen)"/>
+  <g transform="translate(540 270)" fill="none" stroke="#d9f942" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.9">
+    <path d="M-40 -16V-46a40 40 0 0 1 80 0v30"/>
+    <path d="M-58 -16H58V76H-58Z"/>
+    <circle cx="0" cy="22" r="11"/>
+    <path d="M0 33v20"/>
+  </g>
+  <rect x="232" y="130" width="616" height="278" rx="14" fill="url(#scan)"/>
+
+  <!-- his writing, pinned under the screen (hotspot 34,25,32,8 → 367..713 x 480..634) -->
+  <rect x="380" y="486" width="320" height="140" fill="#bdc1c1" opacity="0.92"/>
+  <g stroke="#2b3638" stroke-width="5" stroke-linecap="round">
+    <path d="M410 520h260M410 550h240M410 580h250M410 606h160"/>
+  </g>
+  <circle cx="540" cy="494" r="7" fill="#505a5b"/>
+
+  <!-- the hollow crown on a pedestal (hotspot 40,47,20,10 → 432..648 x 902..1094) -->
+  <path d="M470 1090h140l-12 300h-116z" fill="#16201f" stroke="#505a5b" stroke-width="5"/>
+  <rect x="452" y="1076" width="176" height="22" fill="#2b3638" stroke="#505a5b" stroke-width="4"/>
+  <g transform="translate(540 1010)" fill="#2b3638" stroke="#bdc1c1" stroke-width="5" stroke-linejoin="round">
+    <path d="M-80 58L-88 -20L-44 18L0 -46L44 18L88 -20L80 58Z"/>
+    <path d="M-80 58H80V74H-80Z"/>
+  </g>
+  <ellipse cx="540" cy="1076" rx="60" ry="10" fill="#020404" opacity="0.9"/>
+
+  <!-- the chair with straps (hotspot 8,56,28,18 → 86..389 x 1075..1421) -->
+  <g>
+    <rect x="130" y="1080" width="200" height="200" rx="10" fill="#16201f" stroke="#505a5b" stroke-width="5"/>
+    <rect x="110" y="1270" width="240" height="40" rx="6" fill="#2b3638" stroke="#505a5b" stroke-width="4"/>
+    <path d="M130 1310v100M330 1310v100" stroke="#3a4446" stroke-width="14"/>
+    <g fill="none" stroke="#bdc1c1" stroke-opacity="0.7" stroke-width="10">
+      <path d="M130 1150h200M130 1220h200"/>
+    </g>
+    <g fill="#505a5b"><rect x="215" y="1140" width="30" height="20"/><rect x="215" y="1210" width="30" height="20"/></g>
+  </g>
+
+  <!-- the door he points at (hotspot 72,38,22,30 → 778..1015 x 730..1306) -->
+  <rect x="782" y="736" width="230" height="566" fill="#0f1c1e" stroke="#5b6566" stroke-width="6"/>
+  <rect x="806" y="762" width="182" height="220" fill="none" stroke="#2b3638" stroke-width="4"/>
+  <circle cx="972" cy="1030" r="10" fill="#bdc1c1"/>
+  <text x="897" y="716" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="600" fill="#d9f942" text-anchor="middle" letter-spacing="4">EXIT</text>
+  <path d="M760 660l60 30-60 30" fill="none" stroke="#d9f942" stroke-width="6" stroke-linejoin="round" opacity="0.8"/>
+
+  <!-- floor -->
+  <path d="M0 1400H1080V1920H0z" fill="url(#floor)"/>
+  <path d="M0 1400H1080" stroke="#3a4446" stroke-width="6"/>
+  <g stroke="#16201f" stroke-width="3">
+    <path d="M540 1400L-200 1920M540 1400L120 1920M540 1400L340 1920M540 1400L540 1920M540 1400L740 1920M540 1400L960 1920M540 1400L1280 1920"/>
+    <path d="M0 1470H1080M0 1570H1080M0 1700H1080M0 1860H1080"/>
+  </g>
+
+  <!-- the drain (hotspot 38,84,24,7 → 410..670 x 1613..1747) -->
+  <ellipse cx="540" cy="1680" rx="130" ry="50" fill="#020404" stroke="#505a5b" stroke-width="6"/>
+  <g stroke="#3a4446" stroke-width="7">
+    <path d="M440 1680h200M460 1655h160M460 1705h160M540 1632v96M490 1640v80M590 1640v80"/>
+  </g>
+  <rect x="610" y="1660" width="28" height="22" rx="3" fill="#16201f" stroke="#bdc1c1" stroke-opacity="0.6" stroke-width="2"/>
+</svg>
